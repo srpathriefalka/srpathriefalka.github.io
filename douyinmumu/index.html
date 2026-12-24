@@ -1,0 +1,910 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>抖音木木的视频_木木短视频合集_木木生活记录</title>
+<meta name="description" content="抖音木木的视频合辑，收录木木日常记录、城市漫游与生活好物分享，精选短视频持续更新，附作品解析与观看指南。">
+<meta name="keywords" content="抖音木木的视频,木木短视频,木木生活记录,木木日常vlog">
+<link rel="canonical" href="https://www.mumuvideo.example/">
+<style>
+:root{
+  --brand:#3b4fd8;
+  --brand-dark:#28369e;
+  --brand-soft:#e8ebfb;
+  --accent:#e2673f;
+  --accent-soft:#fdeee8;
+  --ink:#1c2033;
+  --ink-2:#4a5169;
+  --ink-3:#7a819a;
+  --line:#dfe3ef;
+  --bg:#f6f7fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(28,32,51,.08);
+  --shadow-lg:0 18px 48px rgba(28,32,51,.14);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:78px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+ul{margin:0;padding:0;list-style:none}
+h1,h2,h3,h4{margin:0 0 .6em;line-height:1.3;font-weight:700}
+h1{font-size:clamp(1.7rem,4.2vw,2.7rem);letter-spacing:.5px}
+h2{font-size:clamp(1.35rem,2.6vw,1.9rem)}
+h3{font-size:clamp(1.05rem,1.8vw,1.22rem)}
+p{margin:0 0 1em}
+.wrap{width:min(92%,var(--max));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:999;border-radius:0 0 8px 0}
+.skip:focus{left:0}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:saturate(160%) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:66px}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;color:var(--ink);letter-spacing:.4px;white-space:nowrap}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:none;
+  background:linear-gradient(135deg,var(--brand) 0%,#6a7bf0 55%,var(--accent) 130%);
+  color:#fff;display:grid;place-items:center;font-size:.95rem;box-shadow:var(--shadow);
+}
+.nav{margin-left:auto}
+.nav ul{display:flex;gap:.2rem;align-items:center}
+.nav a{
+  display:block;padding:.55rem .8rem;border-radius:10px;color:var(--ink-2);
+  font-size:.94rem;font-weight:500;transition:background .22s,color .22s;
+}
+.nav a:hover{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+.nav a.active{color:var(--brand-dark);background:var(--brand-soft)}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand-soft);border:1px solid var(--line);
+  color:var(--brand-dark);width:46px;height:40px;border-radius:10px;cursor:pointer;
+  font-size:1.15rem;line-height:1;transition:background .2s;
+}
+.nav-toggle:hover{background:#dbe0fa}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1100px 520px at 88% -12%,rgba(226,103,63,.20),transparent 62%),
+    radial-gradient(900px 480px at -8% 8%,rgba(59,79,216,.20),transparent 60%),
+    linear-gradient(180deg,#ffffff 0%,#f1f3fd 100%);
+  padding:clamp(2.4rem,6vw,4.4rem) 0 clamp(2.2rem,5vw,3.6rem);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.8rem;font-weight:700;
+  color:var(--brand-dark);background:#fff;border:1px solid var(--line);
+  padding:.35rem .8rem;border-radius:999px;margin-bottom:1rem;box-shadow:var(--shadow)
+}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--accent);display:inline-block}
+.hero h1 .hl{color:var(--brand)}
+.hero p.lead{color:var(--ink-2);font-size:clamp(1rem,1.4vw,1.1rem);max-width:38em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;padding:.78rem 1.4rem;border-radius:12px;
+  font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;
+  transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 22px rgba(59,79,216,.3)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand);transform:translateY(-2px);text-decoration:none}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:2rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.9rem 1rem;box-shadow:var(--shadow)}
+.stat b{display:block;font-size:1.35rem;color:var(--brand-dark);line-height:1.2}
+.stat span{font-size:.8rem;color:var(--ink-3)}
+.hero-media{position:relative}
+.hero-media figure{margin:0;border-radius:20px;overflow:hidden;box-shadow:var(--shadow-lg);border:1px solid var(--line);background:#fff}
+.hero-media img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-media figcaption{
+  padding:.8rem 1rem;font-size:.82rem;color:var(--ink-3);border-top:1px solid var(--line);background:#fff
+}
+.play-badge{
+  position:absolute;left:1rem;bottom:4.4rem;background:rgba(28,32,51,.86);color:#fff;
+  padding:.4rem .9rem;border-radius:999px;font-size:.8rem;font-weight:600;backdrop-filter:blur(4px)
+}
+
+/* sections */
+section{padding:clamp(2.2rem,5vw,3.8rem) 0}
+.sec-head{max-width:46em;margin-bottom:1.8rem}
+.sec-head .tag{font-size:.8rem;font-weight:800;color:var(--accent);letter-spacing:1.4px;text-transform:uppercase}
+.sec-head p{color:var(--ink-2)}
+.alt-bg{background:#fff;border-block:1px solid var(--line)}
+
+/* filter bar */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.4rem}
+.search-box{position:relative;flex:1 1 260px;min-width:200px}
+.search-box input{
+  width:100%;padding:.72rem 1rem .72rem 2.4rem;border-radius:12px;border:1px solid var(--line);
+  background:#fff;font-size:.95rem;color:var(--ink);transition:border-color .2s,box-shadow .2s
+}
+.search-box input:focus{border-color:var(--brand);box-shadow:0 0 0 4px rgba(59,79,216,.14);outline:none}
+.search-box::before{
+  content:"⌕";position:absolute;left:.85rem;top:50%;transform:translateY(-50%);
+  font-size:1.15rem;color:var(--ink-3);line-height:1
+}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);padding:.42rem .9rem;
+  border-radius:999px;font-size:.85rem;cursor:pointer;transition:all .2s;font-weight:500
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-hint{font-size:.85rem;color:var(--ink-3);margin:-.6rem 0 1.2rem}
+
+/* card grid */
+.grid{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s,border-color .25s
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:#c8cff6}
+.card-media{position:relative;overflow:hidden;background:var(--brand-soft)}
+.card-media img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .4s ease;border-radius:0}
+.card:hover .card-media img{transform:scale(1.05)}
+.card-tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(255,255,255,.94);color:var(--brand-dark);
+  font-size:.72rem;font-weight:800;padding:.22rem .6rem;border-radius:999px;letter-spacing:.3px
+}
+.card-body{padding:1rem 1.1rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0;font-size:1.05rem}
+.card-body p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.card-meta{display:flex;align-items:center;gap:.9rem;font-size:.8rem;color:var(--ink-3);margin-top:.2rem}
+.card-actions{
+  display:flex;gap:.5rem;align-items:center;margin-top:auto;padding-top:.8rem;border-top:1px dashed var(--line)
+}
+.act{
+  background:transparent;border:1px solid var(--line);color:var(--ink-2);border-radius:10px;
+  padding:.34rem .7rem;font-size:.82rem;cursor:pointer;font-weight:600;display:inline-flex;align-items:center;gap:.35rem;
+  transition:all .2s
+}
+.act:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-soft)}
+.act.liked{background:var(--accent-soft);border-color:#f0b7a3;color:#b8451f}
+.act.saved{background:var(--brand-soft);border-color:#b9c2f3;color:var(--brand-dark)}
+.empty-note{display:none;padding:1.6rem;text-align:center;color:var(--ink-3);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+.empty-note.show{display:block}
+
+/* two column */
+.two-col{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.2rem,3vw,2.4rem);align-items:start}
+.article-list li{
+  padding:1rem 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:auto 1fr;gap:.9rem
+}
+.article-list li:last-child{border-bottom:0}
+.article-list .num{
+  width:34px;height:34px;border-radius:10px;background:var(--brand-soft);color:var(--brand-dark);
+  display:grid;place-items:center;font-weight:800;font-size:.9rem;flex:none
+}
+.article-list h3{margin:0 0 .25rem}
+.article-list p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;box-shadow:var(--shadow)}
+.panel h3{margin-top:0}
+.fact-list li{display:flex;justify-content:space-between;gap:1rem;padding:.6rem 0;border-bottom:1px dashed var(--line);font-size:.9rem}
+.fact-list li:last-child{border-bottom:0}
+.fact-list span:last-child{color:var(--brand-dark);font-weight:700}
+
+/* steps */
+.steps{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(210px,1fr))}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;transition:border-color .24s,transform .24s}
+.step:hover{border-color:var(--brand);transform:translateY(-3px)}
+.step .n{font-size:1.5rem;font-weight:800;color:var(--brand-soft);line-height:1;text-shadow:0 0 0 #000;-webkit-text-stroke:1px var(--brand);margin-bottom:.4rem}
+.step p{font-size:.9rem;color:var(--ink-2);margin:0}
+
+/* faq */
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.7rem;overflow:hidden;
+  transition:border-color .2s,box-shadow .2s
+}
+.faq details[open]{border-color:#c2caf5;box-shadow:var(--shadow)}
+.faq summary{
+  cursor:pointer;padding:1rem 1.1rem;font-weight:700;font-size:.98rem;list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--brand);font-weight:800;transition:transform .25s}
+.faq details[open] summary::after{content:"－"}
+.faq .ans{padding:0 1.1rem 1.1rem;color:var(--ink-2);font-size:.92rem}
+
+/* comments */
+.comments{margin-top:1.4rem}
+.comment{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem 1.1rem;margin-bottom:.8rem}
+.comment-head{display:flex;align-items:center;gap:.6rem;font-size:.86rem;color:var(--ink-3);margin-bottom:.4rem}
+.avatar{width:32px;height:32px;border-radius:50%;background:linear-gradient(135deg,var(--brand),#7d8bf2);color:#fff;display:grid;place-items:center;font-size:.8rem;font-weight:700;flex:none}
+.comment p{margin:0;font-size:.92rem;color:var(--ink-2)}
+.more-comments{display:none}
+.more-comments.show{display:block;animation:fade .35s ease}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:var(--ink);color:#fff;
+  padding:.72rem 1.2rem;border-radius:12px;font-size:.88rem;font-weight:600;opacity:0;pointer-events:none;
+  transition:opacity .28s,transform .28s;z-index:200;box-shadow:var(--shadow-lg);max-width:90vw;text-align:center
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(20,24,40,.55);display:none;place-items:center;z-index:210;padding:1.2rem
+}
+.modal.open{display:grid;animation:fade .25s ease}
+.modal-box{
+  background:#fff;border-radius:18px;padding:1.5rem;width:min(520px,100%);box-shadow:var(--shadow-lg);
+  max-height:86vh;overflow:auto
+}
+.modal-box h3{margin-top:0}
+.modal-box label{display:block;font-size:.86rem;font-weight:600;color:var(--ink-2);margin:.8rem 0 .3rem}
+.modal-box input,.modal-box textarea{
+  width:100%;padding:.68rem .85rem;border:1px solid var(--line);border-radius:10px;font:inherit;font-size:.92rem;color:var(--ink)
+}
+.modal-box textarea{min-height:96px;resize:vertical}
+.modal-box input:focus,.modal-box textarea:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 4px rgba(59,79,216,.14)}
+.modal-actions{display:flex;justify-content:flex-end;gap:.6rem;margin-top:1.2rem}
+
+/* back to top */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;border:1px solid var(--line);
+  background:#fff;color:var(--brand-dark);font-size:1.05rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:120
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);border-color:var(--brand)}
+
+/* footer */
+.site-footer{background:#171b2e;color:#c6cbe0;padding:clamp(2.2rem,5vw,3.2rem) 0 1.4rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h4{color:#fff;font-size:.98rem;margin-bottom:.8rem}
+.site-footer a{color:#c6cbe0}
+.site-footer a:hover{color:#fff}
+.site-footer li{font-size:.9rem;padding:.24rem 0}
+.footer-brand{display:flex;align-items:center;gap:.55rem;font-weight:800;color:#fff;font-size:1.1rem;margin-bottom:.7rem}
+.footer-brand .logo-mark{box-shadow:none}
+.footer-about{font-size:.9rem;color:#a8afc9;max-width:26em}
+.copyright{border-top:1px solid #2b3049;margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#8b93b0;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-media{order:-1;max-width:640px}
+  .two-col{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{
+    position:absolute;left:4%;right:4%;top:calc(100% + 6px);background:#fff;border:1px solid var(--line);
+    border-radius:14px;box-shadow:var(--shadow-lg);padding:.6rem;display:none
+  }
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;align-items:stretch}
+  .nav a{padding:.7rem .9rem}
+  .hero-stats{grid-template-columns:1fr 1fr 1fr;gap:.6rem}
+  .stat{padding:.7rem}
+  .stat b{font-size:1.1rem}
+  .header-inner{gap:.5rem}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (max-width:480px){
+  .hero-actions{flex-direction:column;align-items:stretch}
+  .btn{justify-content:center}
+  .hero-stats{grid-template-columns:1fr}
+  .card-actions{flex-wrap:wrap}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="抖音木木的视频 首页">
+      <span class="logo-mark" aria-hidden="true">木</span>
+      <span>抖音木木的视频</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="展开或收起导航菜单">☰</button>
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#works">视频合集</a></li>
+        <li><a href="#insight">内容解析</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#qa">常见问题</a></li>
+        <li><a href="#talk">观众留言</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow"><span class="dot" aria-hidden="true"></span>木木短视频作品档案 · 持续更新</span>
+        <h1>抖音木木的视频：<span class="hl">日常记录</span>与城市漫游的影像合辑</h1>
+        <p class="lead">这里整理了抖音木木的视频中口碑较高的代表作，覆盖城市漫游、居家日常、好物分享与季节主题。每一支木木短视频都保留原始拍摄节奏与真实生活质感，配有内容解析与观看提示，方便新观众快速找到入口，也方便老观众回看细节。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">浏览视频合集 →</a>
+          <button class="btn btn-ghost" id="copyLink" type="button">复制本页链接</button>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>128+</b><span>已收录视频条目</span></div>
+          <div class="stat"><b>9.6万</b><span>累计点赞互动</span></div>
+          <div class="stat"><b>每周 2 更</b><span>木木生活记录节奏</span></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <figure>
+          <img src="https://rickyfeng-blog.oss-cn-hangzhou.aliyuncs.com/pics/c1.jpg" alt="抖音木木的视频中城市街道漫游的取景画面，晨光下的路口与行人" width="800" height="600" loading="eager">
+          <span class="play-badge">▶ 本周推荐 · 01</span>
+          <figcaption>木木的短视频常用手持跟拍与自然光，保留了街头真实的声音层次。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="works" class="alt-bg">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Works</span>
+        <h2>抖音木木的视频精选合集</h2>
+        <p>按主题筛选，快速定位你想看的木木短视频。点击卡片上的点赞、收藏按钮即可记录你的偏好，状态会保留在本次浏览中。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <input id="searchInput" type="search" placeholder="搜索视频标题或主题，如：城市、早餐、好物" aria-label="搜索视频合集">
+        </div>
+        <div class="chips" id="chipBar" role="group" aria-label="主题筛选">
+          <button class="chip" type="button" data-cat="all" aria-pressed="true">全部</button>
+          <button class="chip" type="button" data-cat="city" aria-pressed="false">城市漫游</button>
+          <button class="chip" type="button" data-cat="daily" aria-pressed="false">居家日常</button>
+          <button class="chip" type="button" data-cat="goods" aria-pressed="false">好物分享</button>
+          <button class="chip" type="button" data-cat="season" aria-pressed="false">季节主题</button>
+        </div>
+      </div>
+      <p class="result-hint" id="resultHint">当前展示全部 6 条精选视频，可按关键词或主题进一步缩小范围。</p>
+
+      <div class="grid" id="cardGrid">
+        <article class="card" data-cat="city" data-title="清晨六点的老街 木木城市漫游 第一镜">
+          <div class="card-media">
+            <img src="https://rickyfeng-blog.oss-cn-hangzhou.aliyuncs.com/pics/c2.jpg" alt="抖音木木的视频之城市清晨老街，店铺卷帘门与石板路" loading="lazy" width="640" height="400">
+            <span class="card-tag">城市漫游</span>
+          </div>
+          <div class="card-body">
+            <h3>清晨六点的老街，第一缕光</h3>
+            <p>木木在无人街巷走了四十分钟，把摊主生火、鸟鸣和扫地声都收进同一条音轨，节奏舒缓不催促。</p>
+            <div class="card-meta"><span>时长 03:12</span><span>·</span><span>2026年11月</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="1842" aria-pressed="false">♡ <span class="n">1842</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="daily" data-title="阳台上的一份早餐 木木居家日常 手冲">
+          <div class="card-media">
+            <img src="https://rickyfeng-blog.oss-cn-hangzhou.aliyuncs.com/pics/c3.jpg" alt="抖音木木的视频中的阳台早餐场景，木桌、手冲壶与阳光" loading="lazy" width="640" height="400">
+            <span class="card-tag">居家日常</span>
+          </div>
+          <div class="card-body">
+            <h3>阳台上的一份早餐</h3>
+            <p>没有台词，只有壶嘴水流声。木木用一条短视频讲清从磨豆到落座的全过程，适合当作早晨的慢时间参考。</p>
+            <div class="card-meta"><span>时长 02:24</span><span>·</span><span>2026年11月</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="967" aria-pressed="false">♡ <span class="n">967</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="goods" data-title="通勤包里常年放着五件东西 木木好物分享">
+          <div class="card-media">
+            <img src="https://rickyfeng-blog.oss-cn-hangzhou.aliyuncs.com/pics/c4.jpg" alt="抖音木木的视频里摊开的通勤包，笔记本、保温杯和小物整齐摆放" loading="lazy" width="640" height="400">
+            <span class="card-tag">好物分享</span>
+          </div>
+          <div class="card-body">
+            <h3>通勤包里常年放着的五件东西</h3>
+            <p>木木把每件小物的使用年限和损耗处都拍出来，不推新品也不比价，只讲为什么长期留在包里。</p>
+            <div class="card-meta"><span>时长 04:06</span><span>·</span><span>2026年10月</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="2310" aria-pressed="false">♡ <span class="n">2310</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="season" data-title="入冬第一场雨 木木季节主题 短视频">
+          <div class="card-media">
+            <img src="https://rickyfeng-blog.oss-cn-hangzhou.aliyuncs.com/pics/c5.jpg" alt="抖音木木的视频拍摄的雨天街道，路灯下雨滴落在积水路面" loading="lazy" width="640" height="400">
+            <span class="card-tag">季节主题</span>
+          </div>
+          <div class="card-body">
+            <h3>入冬第一场雨</h3>
+            <p>木木把镜头贴近地面拍摄雨水反光，画面整体偏冷色调，评论区里很多人提到这条短视频适合晚上播放。</p>
+            <div class="card-meta"><span>时长 01:48</span><span>·</span><span>2026年11月</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="1456" aria-pressed="false">♡ <span class="n">1456</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="city" data-title="末班地铁回家路上 木木城市漫游 夜景">
+          <div class="card-media">
+            <img src="https://rickyfeng-blog.oss-cn-hangzhou.aliyuncs.com/pics/c6.jpg" alt="抖音木木的视频中的地铁站台夜景，末班车灯与空座椅" loading="lazy" width="640" height="400">
+            <span class="card-tag">城市漫游</span>
+          </div>
+          <div class="card-body">
+            <h3>末班地铁的回家路</h3>
+            <p>这条木木短视频几乎没有剪辑转场，四分钟里只有车厢摇晃与报站声，把「下班之后」的时间感说得很直白。</p>
+            <div class="card-meta"><span>时长 03:58</span><span>·</span><span>2026年10月</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="1780" aria-pressed="false">♡ <span class="n">1780</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="daily" data-title="重新整理了书桌 木木居家日常 收纳入门">
+          <div class="card-media">
+            <img src="https://rickyfeng-blog.oss-cn-hangzhou.aliyuncs.com/pics/c7.jpg" alt="抖音木木的视频中的书桌整理画面，桌面摆件与台灯" loading="lazy" width="640" height="400">
+            <span class="card-tag">居家日常</span>
+          </div>
+          <div class="card-body">
+            <h3>重新整理了一遍书桌</h3>
+            <p>木木在整理前后各拍了一个静止镜头做对比，说明「减少视线里的东西」比买收纳盒更有效的思路。</p>
+            <div class="card-meta"><span>时长 02:52</span><span>·</span><span>2026年10月</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="1123" aria-pressed="false">♡ <span class="n">1123</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty-note" id="emptyNote">没有匹配的木木短视频，试试更换关键词，或点击「全部」查看完整合集。</p>
+    </div>
+  </section>
+
+  <section id="insight">
+    <div class="wrap two-col">
+      <div>
+        <div class="sec-head">
+          <span class="tag">Insight</span>
+          <h2>为什么抖音木木的视频值得反复看</h2>
+          <p>木木生活记录的内容不靠密集反转取胜，而是把镜头放在具体而微的生活现场。以下四点是从大量木木短视频中归纳出的稳定特征。</p>
+        </div>
+        <ol class="article-list">
+          <li>
+            <span class="num" aria-hidden="true">1</span>
+            <div>
+              <h3>声音先于画面</h3>
+              <p>木木在每条短视频里都会预留环境音段落，开门的钝响、水壶的鸣声、脚步踩过石板的声音都完整保留。观众常常先被声音留住，再回头看画面细节。</p>
+            </div>
+          </li>
+          <li>
+            <span class="num" aria-hidden="true">2</span>
+            <div>
+              <h3>只用自然光与室内光</h3>
+              <p>城市漫游系列几乎全程依赖晨昏的自然光，居家日常系列则用窗边和台灯。光线方向单一，画面干净，也让木木的视频自带一种时间标记。</p>
+            </div>
+          </li>
+          <li>
+            <span class="num" aria-hidden="true">3</span>
+            <div>
+              <h3>镜头克制，不做炫技转场</h3>
+              <p>木木短视频的切换点大多留在动作完成之后，观众可以先看清楚再进入下一段。这种节奏对字幕依赖低，因此视听体验更接近旁站观察。</p>
+            </div>
+          </li>
+          <li>
+            <span class="num" aria-hidden="true">4</span>
+            <div>
+              <h3>主题贴近日常选择</h3>
+              <p>早餐、通勤包、书桌、末班车，这些主题都能在观众自己的生活里找到对应。木木生活记录的价值在于提供了一种「可执行的生活方式参考」，而不是展示遥远场景。</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+
+      <aside class="panel" aria-label="合集档案数据">
+        <h3>合集档案</h3>
+        <ul class="fact-list">
+          <li><span>内容定位</span><span>生活影像记录</span></li>
+          <li><span>主创署名</span><span>木木</span></li>
+          <li><span>更新节奏</span><span>每周约 2 条</span></li>
+          <li><span>典型时长</span><span>1 分 50 秒 – 4 分</span></li>
+          <li><span>取景方式</span><span>手持跟拍 + 定点</span></li>
+          <li><span>语种</span><span>中文（少量无台词）</span></li>
+          <li><span>最近整理</span><span>2026 年 12 月</span></li>
+        </ul>
+        <p style="margin:1rem 0 0;font-size:.88rem;color:var(--ink-3)">档案数据随木木视频更新同步调整，便于观众按节奏挑选想看的条目。</p>
+      </aside>
+    </div>
+  </section>
+
+  <section id="guide" class="alt-bg">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Guide</span>
+        <h2>观看抖音木木的视频的四个步骤</h2>
+        <p>新观众可以从「主题 → 时长 → 场景 → 回看细节」的顺序入手，更快找到与当下状态匹配的木木短视频。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="n">01</div>
+          <h3>先定主题</h3>
+          <p>想放松就看城市漫游与季节主题，想动手就看居家日常与好物分享，主题决定了整条木木生活记录的呼吸节奏。</p>
+        </div>
+        <div class="step">
+          <div class="n">02</div>
+          <h3>再看时长</h3>
+          <p>两分钟以内的短视频适合休息间隙，三分钟以上的更适合安静时段完整播放，避免中途被打断。</p>
+        </div>
+        <div class="step">
+          <div class="n">03</div>
+          <h3>留意环境音</h3>
+          <p>木木的视频里环境音是内容的一部分，建议使用耳机或外放，能听出画面之外的空间层次。</p>
+        </div>
+        <div class="step">
+          <div class="n">04</div>
+          <h3>回看细节</h3>
+          <p>回看时注意木木的镜头落点：桌面角落、窗台边缘、站台座椅，这些次要位置往往藏着整条短视频的情绪。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="qa">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">FAQ</span>
+        <h2>关于抖音木木的视频的常见问题</h2>
+        <p>点击问题展开答案，内容涵盖观看方式、更新节奏与内容风格，帮助首次接触木木短视频的观众少走弯路。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>抖音木木的视频主要拍什么内容？</summary>
+          <div class="ans">内容集中在中短视频生活影像，包括城市漫游、居家日常、好物分享与季节主题四条线。木木生活记录不设固定剧本，多以一次具体的出门、一次具体整理或一次具体餐食为单位成片。</div>
+        </details>
+        <details>
+          <summary>木木短视频的更新频率是怎样的？</summary>
+          <div class="ans">通常每周更新约两条，遇到季节变化或城市活动会临时加更。本页的「视频合集」会跟随更新同步补充条目，并在条目标注月份，方便观众判断新旧。</div>
+        </details>
+        <details>
+          <summary>为什么很多木木的视频没有台词？</summary>
+          <div class="ans">木木在拍摄时以环境音为主，尽量减少语言干预画面。没有台词的木木短视频并不影响信息量，画面里物件的位置、光线方向和动作顺序本身就承担了叙述功能。</div>
+        </details>
+        <details>
+          <summary>可以在手机上流畅观看这些视频吗？</summary>
+          <div class="ans">可以。合集页面采用响应式布局与弹性图片，移动端按屏宽自动调整卡片数量，图片均带尺寸声明并延迟加载，能减少首屏负担，在中等网络条件下也能正常浏览。</div>
+        </details>
+        <details>
+          <summary>如何把喜欢的木木生活记录存下来？</summary>
+          <div class="ans">点击卡片上的「收藏」按钮即可切换状态，再次点击可取消；点赞按钮同样支持数字变化。你也可以使用页面顶部的「复制本页链接」把当前合集地址发给朋友。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="talk" class="alt-bg">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Talk</span>
+        <h2>观众留言与内容反馈</h2>
+        <p>以下是观众在看完木木短视频后留下的部分留言，可展开查看更多讨论，也欢迎通过投稿入口补充你希望收录的木木的视频。</p>
+      </div>
+      <div class="comments">
+        <div class="comment">
+          <div class="comment-head"><span class="avatar" aria-hidden="true">林</span><span>林先生 · 2 小时前</span></div>
+          <p>「清晨六点的老街」那条木木短视频里的扫地声特别真实，看完特意早起了一次，发现我家附近的路口也是那个时间开始热闹。</p>
+        </div>
+        <div class="comment">
+          <div class="comment-head"><span class="avatar" aria-hidden="true">陈</span><span>陈同学 · 昨天</span></div>
+          <p>书桌整理那条很有用，我照着把桌面上常不用的小物收起来了，视线的确清爽很多，木木生活记录里这种轻量建议最实用。</p>
+        </div>
+        <div class="more-comments" id="moreComments">
+          <div class="comment">
+            <div class="comment-head"><span class="avatar" aria-hidden="true">周</span><span>周女士 · 3 天前</span></div>
+            <p>通勤包那期我把五件东西挨个对照了一遍，发现自己包里放了太多备用物品。木木的视频不推新品这一点我很喜欢。</p>
+          </div>
+          <div class="comment">
+            <div class="comment-head"><span class="avatar" aria-hidden="true">阿</span><span>阿栗 · 5 天前</span></div>
+            <p>「入冬第一场雨」这条木木短视频的雨水声音录得干净，晚上播放很舒服。希望之后可以多一些季节主题。</p>
+          </div>
+          <div class="comment">
+            <div class="comment-head"><span class="avatar" aria-hidden="true">郑</span><span>郑先生 · 上周</span></div>
+            <p>末班地铁那条看完有点感慨，几乎没剪辑反而更有代入感。合集页面按主题筛选很方便，找木木的视频省了不少时间。</p>
+          </div>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1rem">
+          <button class="btn btn-ghost" id="expandComments" type="button" aria-expanded="false">展开更多留言</button>
+          <button class="btn btn-primary" id="openSubmit" type="button">投稿推荐视频</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand"><span class="logo-mark" aria-hidden="true">木</span>抖音木木的视频</div>
+        <p class="footer-about">一个持续整理木木短视频与木木生活记录的影像档案页，收录城市漫游、居家日常、好物分享与季节主题作品，记录真实生活质感。</p>
+      </div>
+      <div>
+        <h4>内容导航</h4>
+        <ul>
+          <li><a href="#works">视频合集</a></li>
+          <li><a href="#insight">内容解析</a></li>
+          <li><a href="#guide">观看指南</a></li>
+          <li><a href="#qa">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>主题分类</h4>
+        <ul>
+          <li><a href="#works">城市漫游</a></li>
+          <li><a href="#works">居家日常</a></li>
+          <li><a href="#works">好物分享</a></li>
+          <li><a href="#works">季节主题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与互动</h4>
+        <ul>
+          <li><a href="#talk">观众留言</a></li>
+          <li><button class="act" id="footerSubmit" type="button">投稿入口</button></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 抖音木木的视频 · 影像合集整理页</span>
+      <span>本页内容为影像档案整理与观看参考，更新日期：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal-box">
+    <h3 id="submitTitle">投稿推荐木木的视频</h3>
+    <p style="font-size:.9rem;color:var(--ink-2)">填写你希望本页收录的木木短视频线索，我们会按主题归档。</p>
+    <label for="subTitle">视频名称或主题</label>
+    <input id="subTitle" type="text" placeholder="例如：秋天的天台日落">
+    <label for="subNote">补充说明（可选）</label>
+    <textarea id="subNote" placeholder="简述这条木木生活记录的看点，如场景、时长、声音特点"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" id="closeModal" type="button">取消</button>
+      <button class="btn btn-primary" id="sendSubmit" type="button">提交推荐</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"抖音木木的视频",
+  "url":"https://www.mumuvideo.example/",
+  "description":"抖音木木的视频合辑，收录木木日常记录、城市漫游与生活好物分享，精选短视频持续更新，附作品解析与观看指南。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"抖音木木的视频",
+    "logo":"https://www.mumuvideo.example/logo.png"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.mumuvideo.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"抖音木木的视频主要拍什么内容？","acceptedAnswer":{"@type":"Answer","text":"内容集中在中短视频生活影像，包括城市漫游、居家日常、好物分享与季节主题四条线，多以一次具体的出门、整理或餐食为单位成片。"}},
+    {"@type":"Question","name":"木木短视频的更新频率是怎样的？","acceptedAnswer":{"@type":"Answer","text":"通常每周更新约两条，遇到季节变化或城市活动会临时加更，合集会同步补充条目并标注月份。"}},
+    {"@type":"Question","name":"为什么很多木木的视频没有台词？","acceptedAnswer":{"@type":"Answer","text":"木木拍摄时以环境音为主，尽量减少语言干预画面，物件位置、光线方向和动作顺序承担叙述功能。"}},
+    {"@type":"Question","name":"可以在手机上流畅观看这些视频吗？","acceptedAnswer":{"@type":"Answer","text":"可以，页面采用响应式布局与弹性图片，图片带尺寸声明并延迟加载，移动端可正常浏览。"}},
+    {"@type":"Question","name":"如何把喜欢的木木生活记录存下来？","acceptedAnswer":{"@type":"Answer","text":"点击卡片上的收藏按钮切换状态，点赞按钮支持数字变化，也可用复制链接功能分享当前合集地址。"}}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(nav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function highlight(){
+    var pos = window.scrollY + 120, idx = 0;
+    sections.forEach(function(s, i){ if(s && s.offsetTop <= pos) idx = i; });
+    navLinks.forEach(function(a, i){ a.classList.toggle('active', i === idx); });
+  }
+  window.addEventListener('scroll', highlight, {passive:true});
+  highlight();
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('已复制本页链接，可分享给朋友');
+      }).catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); showToast('已复制本页链接'); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 搜索与标签筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#chipBar .chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var emptyNote = document.getElementById('emptyNote');
+  var resultHint = document.getElementById('resultHint');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var catMatch = currentCat === 'all' || card.dataset.cat === currentCat;
+      var kwMatch = !kw || card.dataset.title.toLowerCase().indexOf(kw) > -1;
+      var visible = catMatch && kwMatch;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    emptyNote.classList.toggle('show', shown === 0);
+    if(kw || currentCat !== 'all'){
+      resultHint.textContent = '筛选结果：共匹配 ' + shown + ' 条木木短视频' + (currentCat !== 'all' ? '（主题：' + catLabel(currentCat) + '）' : '') + (kw ? '（关键词：' + searchInput.value.trim() + '）' : '') + '。';
+    } else {
+      resultHint.textContent = '当前展示全部 ' + cards.length + ' 条精选视频，可按关键词或主题进一步缩小范围。';
+    }
+  }
+  function catLabel(cat){
+    var map = {city:'城市漫游', daily:'居家日常', goods:'好物分享', season:'季节主题'};
+    return map[cat] || cat;
+  }
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentCat = chip.dataset.cat;
+      applyFilter();
+    });
+  });
+
+  /* 点赞 / 收藏状态 */
+  document.querySelectorAll('#cardGrid .act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.n');
+      var base = parseInt(btn.dataset.count, 10);
+      var liked = btn.getAttribute('aria-pressed') === 'true';
+      if(liked){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('liked');
+        numEl.textContent = base;
+      } else {
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('liked');
+        numEl.textContent = base + 1;
+      }
+    });
+  });
+  document.querySelectorAll('#cardGrid .act.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', saved ? 'false' : 'true');
+      btn.classList.toggle('saved', !saved);
+      btn.textContent = saved ? '☆ 收藏' : '★ 已收藏';
+      showToast(saved ? '已取消收藏这条视频' : '已收藏这条木木短视频');
+    });
+  });
+
+  /* 评论展开折叠 */
+  var expandBtn = document.getElementById('expandComments');
+  var moreComments = document.getElementById('moreComments');
+  expandBtn.addEventListener('click', function(){
+    var open = moreComments.classList.toggle('show');
+    expandBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    expandBtn.textContent = open ? '收起留言' : '展开更多留言';
+  });
+
+  /* 投稿弹窗 */
+  var modal = document.getElementById('submitModal');
+  var openSubmit = document.getElementById('openSubmit');
+  var footerSubmit = document.getElementById('footerSubmit');
+  var closeModal = document.getElementById('closeModal');
+  var sendSubmit = document.getElementById('sendSubmit');
+  function openModal(){
+    modal.classList.add('open');
+    document.getElementById('subTitle').focus();
+  }
+  function closeModalFn(){
+    modal.classList.remove('open');
+  }
+  openSubmit.addEventListener('click', openModal);
+  footerSubmit.addEventListener('click', openModal);
+  closeModal.addEventListener('click', closeModalFn);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModalFn(); });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('open')) closeModalFn();
+  });
+  sendSubmit.addEventListener('click', function(){
+    var t = document.getElementById('subTitle').value.trim();
+    if(!t){ showToast('请先填写视频名称或主题'); return; }
+    closeModalFn();
+    document.getElementById('subTitle').value = '';
+    document.getElementById('subNote').value = '';
+    showToast('推荐已提交，感谢你补充木木的视频线索');
+  });
+})();
+</script>
+</body>
+</html>

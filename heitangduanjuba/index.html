@@ -1,0 +1,655 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>黑糖短剧_黑糖短剧官网平台_黑糖短剧免费看剧入口</title>
+<meta name="description" content="黑糖短剧是专注竖屏微短剧的独立厂牌，提供都市爽剧、古装甜宠与悬疑短篇，黑糖短剧官网免费看剧、更新日志与幕后访谈。">
+<meta name="keywords" content="黑糖短剧,短剧,竖屏微短剧,黑糖短剧官网,免费看剧">
+<meta name="robots" content="index,follow">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#7b2d4a;
+  --brand-2:#b5486f;
+  --brand-3:#f0a8c0;
+  --ink:#221a20;
+  --ink-2:#4c3f47;
+  --bg:#fbf7f9;
+  --card:#ffffff;
+  --line:#e9dce2;
+  --ok:#2f7d5d;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(123,45,74,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h2{font-size:clamp(1.4rem,2.6vw,2rem)}
+h3{font-size:clamp(1.05rem,1.7vw,1.25rem)}
+p{margin:0 0 1em}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1140px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:12px;top:12px;background:var(--brand);color:#fff;padding:10px 16px;border-radius:8px;z-index:99}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  backdrop-filter:blur(10px);
+  background:rgba(251,247,249,.88);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;letter-spacing:.02em;color:var(--brand)}
+.logo .dot{width:22px;height:22px;border-radius:50%;background:radial-gradient(circle at 30% 30%,var(--brand-3),var(--brand-2) 60%,var(--brand));box-shadow:var(--shadow)}
+nav ul{display:flex;gap:1.4rem;list-style:none;margin:0;padding:0;font-size:.95rem}
+nav a{color:var(--ink-2);padding:.35rem .1rem;border-bottom:2px solid transparent;transition:color .2s,border-color .2s}
+nav a:hover,nav a:focus-visible{color:var(--brand);border-color:var(--brand-3)}
+.burger{display:none;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:.45rem .6rem;font-size:1.1rem;cursor:pointer;color:var(--brand)}
+.burger span{display:block;width:20px;height:2px;background:var(--brand);margin:4px 0;border-radius:2px}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#3a1626 0%,#7b2d4a 52%,#b5486f 100%);
+  color:#fff;padding:clamp(2.5rem,6vw,4.5rem) 0;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(240,168,192,.40),transparent 55%),radial-gradient(circle at 8% 88%,rgba(255,255,255,.14),transparent 45%);
+  pointer-events:none;
+}
+.hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center}
+.hero h1{font-size:clamp(1.8rem,4.4vw,2.9rem);letter-spacing:.01em}
+.hero .tag{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);padding:.28rem .8rem;border-radius:999px;font-size:.82rem;margin-bottom:1rem}
+.hero p{color:#f6e6ec;font-size:1.02rem;max-width:46ch}
+.hero .cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{display:inline-flex;align-items:center;gap:.45rem;padding:.72rem 1.4rem;border-radius:999px;font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s}
+.btn-primary{background:#fff;color:var(--brand);box-shadow:0 10px 24px rgba(0,0,0,.18)}
+.btn-primary:hover{transform:translateY(-2px)}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+.btn-ghost:hover{background:rgba(255,255,255,.15)}
+.hero figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.32);border:1px solid rgba(255,255,255,.25)}
+.hero figure img{aspect-ratio:4/3;object-fit:cover}
+.hero figcaption{font-size:.8rem;color:#eccdd9;padding:.5rem .8rem;background:rgba(0,0,0,.25)}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:1.4rem;margin:-2.2rem auto 0;position:relative;z-index:2;width:min(1140px,92vw)}
+.stat{text-align:center}
+.stat b{display:block;font-size:clamp(1.25rem,2.6vw,1.7rem);color:var(--brand)}
+.stat small{color:var(--ink-2);font-size:.82rem}
+
+/* sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.sec-head{max-width:66ch;margin-bottom:1.8rem}
+.sec-head .kicker{color:var(--brand-2);font-weight:700;font-size:.85rem;letter-spacing:.12em}
+.sec-head p{color:var(--ink-2)}
+
+/* filter */
+.tools{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.4rem}
+.chip{background:#fff;border:1px solid var(--line);color:var(--ink-2);padding:.42rem 1rem;border-radius:999px;font-size:.88rem;cursor:pointer;transition:.2s}
+.chip:hover{border-color:var(--brand-3);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search{flex:1 1 220px;display:flex;gap:.5rem;max-width:340px}
+.search input{flex:1;padding:.5rem .85rem;border-radius:999px;border:1px solid var(--line);background:#fff;font-size:.9rem;color:var(--ink)}
+.search input::placeholder{color:#a1919a}
+.search button{padding:.5rem 1rem;border-radius:999px;border:none;background:var(--brand-2);color:#fff;font-weight:600;cursor:pointer;font-size:.88rem}
+.empty{display:none;color:var(--ink-2);font-size:.9rem;padding:.8rem 0}
+
+/* cards grid */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1.3rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:0 16px 36px rgba(123,45,74,.14);border-color:var(--brand-3)}
+.card .thumb{position:relative;overflow:hidden;background:#f2e5eb}
+.card .thumb img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.card:hover .thumb img{transform:scale(1.06)}
+.badge{position:absolute;left:.7rem;top:.7rem;background:rgba(123,45,74,.92);color:#fff;font-size:.72rem;padding:.18rem .6rem;border-radius:999px}
+.card .body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card h3{margin:0;font-size:1.05rem}
+.card .meta{font-size:.78rem;color:#8a7a82}
+.card .desc{font-size:.88rem;color:var(--ink-2);margin:0;flex:1}
+.actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.3rem}
+.act{display:inline-flex;align-items:center;gap:.3rem;font-size:.8rem;padding:.32rem .7rem;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--ink-2);cursor:pointer;transition:.2s}
+.act:hover{border-color:var(--brand-3);color:var(--brand)}
+.act[data-on="true"]{background:#fdeff4;border-color:var(--brand-3);color:var(--brand);font-weight:600}
+
+/* about two-col */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.two figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.two figure img{aspect-ratio:4/3;object-fit:cover}
+.pill-list{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.6rem}
+.pill-list li{display:flex;gap:.6rem;font-size:.92rem;color:var(--ink-2)}
+.pill-list li::before{content:"◆";color:var(--brand-2);font-size:.7rem;line-height:1.9}
+
+/* timeline */
+.timeline{list-style:none;padding:0;margin:0;display:grid;gap:1rem}
+.timeline li{position:relative;padding:1rem 1.2rem 1rem 3rem;background:var(--card);border:1px solid var(--line);border-radius:var(--radius)}
+.timeline li::before{content:"";position:absolute;left:1.15rem;top:1.35rem;width:10px;height:10px;border-radius:50%;background:var(--brand-2);box-shadow:0 0 0 4px #f6dde6}
+.timeline time{display:block;font-size:.78rem;color:var(--brand-2);font-weight:700;letter-spacing:.04em}
+.timeline h3{margin:.15rem 0 .3rem;font-size:1rem}
+.timeline p{margin:0;font-size:.88rem;color:var(--ink-2)}
+
+/* faq */
+.faq{display:grid;gap:.7rem}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem;transition:border-color .2s}
+details[open]{border-color:var(--brand-3);box-shadow:var(--shadow)}
+summary{cursor:pointer;font-weight:600;font-size:.96rem;list-style:none;display:flex;justify-content:space-between;gap:1rem;color:var(--ink)}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--brand-2);font-weight:700}
+details[open] summary::after{content:"–"}
+details p{margin:.7rem 0 0;font-size:.9rem;color:var(--ink-2)}
+
+/* footer */
+footer.site{background:#2b1a22;color:#e8d6de;padding:2.6rem 0 1.4rem;margin-top:2rem}
+.foot{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+footer h3{color:#fff;font-size:.98rem;margin-bottom:.7rem}
+footer a{color:#dcc3ce;font-size:.9rem}
+footer a:hover{color:#fff;text-decoration:underline}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+.foot p{font-size:.88rem;color:#c9aebb}
+.copy{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.8rem;color:#b0949f;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* toast & top */
+#toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:#2b1a22;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:80}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#top{position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:0 10px 24px rgba(123,45,74,.35);opacity:0;pointer-events:none;transition:.3s;z-index:70}
+#top.show{opacity:1;pointer-events:auto}
+
+@media (max-width:1024px){
+  .hero .wrap{grid-template-columns:1fr;gap:1.8rem}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .two{grid-template-columns:1fr}
+  .foot{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  nav ul{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;gap:0;padding:.5rem 4vw 1rem;
+    display:none;box-shadow:0 12px 24px rgba(123,45,74,.10);
+  }
+  nav ul.open{display:flex}
+  nav li{border-bottom:1px solid var(--line)}
+  nav a{display:block;padding:.8rem 0}
+  .burger{display:block}
+  .stats{margin-top:-1rem;padding:1.1rem}
+  .foot{grid-template-columns:1fr}
+  .search{max-width:100%}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top-anchor" aria-label="黑糖短剧首页"><span class="dot" aria-hidden="true"></span>黑糖短剧</a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="menu">
+      <span></span><span></span><span></span>
+    </button>
+    <nav aria-label="主导航">
+      <ul id="menu">
+        <li><a href="#drama">热播短剧</a></li>
+        <li><a href="#studio">关于黑糖</a></li>
+        <li><a href="#news">最新动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系合作</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top-anchor"></div>
+
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <span class="tag">竖屏微短剧 · 原创厂牌</span>
+        <h1>黑糖短剧：把三分钟讲成一场好戏</h1>
+        <p>黑糖短剧以“甜中带苦、苦尽有回甘”为叙事底色，专注都市情感、古装甜宠与悬疑短篇三条主线。每部作品控制在三到十分钟，竖屏拍摄、节奏紧凑，在通勤路上就能看完一整段完整的人生。</p>
+        <div class="cta">
+          <a class="btn btn-primary" href="#drama">浏览剧集库</a>
+          <a class="btn btn-ghost" href="#studio">了解创作理念</a>
+        </div>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=900&q=70" alt="黑糖短剧竖屏片场中的摄影机与灯光布置">
+        <figcaption>黑糖短剧·2026冬季新剧片场实录</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <div class="stats" aria-label="黑糖短剧平台数据">
+    <div class="stat"><b>180+</b><small>原创短剧集数</small></div>
+    <div class="stat"><b>3.2亿</b><small>累计观看次数</small></div>
+    <div class="stat"><b>46</b><small>合作签约演员</small></div>
+    <div class="stat"><b>4.8</b><small>观众平均评分</small></div>
+  </div>
+
+  <section id="drama">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">剧集库</div>
+        <h2>黑糖短剧热播剧集，按题材自由筛选</h2>
+        <p>从上新到完结，从都市爽剧到古装甜宠，黑糖短剧的每一部作品都坚持“一集一个钩子、三集一次反转”。点击题材标签或输入剧名，即可快速找到想看的那一部。</p>
+      </div>
+
+      <div class="tools">
+        <div role="group" aria-label="题材筛选">
+          <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" data-filter="都市" aria-pressed="false">都市爽剧</button>
+          <button class="chip" data-filter="古装" aria-pressed="false">古装甜宠</button>
+          <button class="chip" data-filter="悬疑" aria-pressed="false">悬疑短篇</button>
+        </div>
+        <form class="search" id="searchForm" role="search">
+          <input type="search" id="q" placeholder="搜索剧名，如“糖霜”" aria-label="搜索短剧名称">
+          <button type="submit">搜索</button>
+        </form>
+      </div>
+
+      <p class="empty" id="empty">暂无匹配的黑糖短剧，换个关键词试试。</p>
+
+      <div class="grid" id="grid">
+        <article class="card" data-cat="都市" data-name="糖霜里的夏天">
+          <div class="thumb"><span class="badge">都市</span>
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=700&q=70" alt="都市甜宠短剧《糖霜里的夏天》的霓虹街景海报">
+          </div>
+          <div class="body">
+            <h3>糖霜里的夏天</h3>
+            <div class="meta">2026 · 12集 · 甜宠治愈</div>
+            <p class="desc">甜品店老板与冷面建筑师的一段慢热关系，用一整个夏天发酵。</p>
+            <div class="actions">
+              <button class="act like" type="button" data-count="1268">👍 点赞 <b>1268</b></button>
+              <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="古装" data-name="长安雾起时">
+          <div class="thumb"><span class="badge">古装</span>
+            <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=700&q=70" alt="古装甜宠短剧《长安雾起时》的宫廷长廊取景">
+          </div>
+          <div class="body">
+            <h3>长安雾起时</h3>
+            <div class="meta">2026 · 15集 · 古装轻喜</div>
+            <p class="desc">小医女误入宫墙，靠一张药方在朝堂与深宫之间周旋。</p>
+            <div class="actions">
+              <button class="act like" type="button" data-count="942">👍 点赞 <b>942</b></button>
+              <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="悬疑" data-name="电梯停在十三层">
+          <div class="thumb"><span class="badge">悬疑</span>
+            <img src="https://images.unsplash.com/photo-1509909756405-be0199881695?auto=format&fit=crop&w=700&q=70" alt="悬疑短篇《电梯停在十三层》的昏暗电梯门镜头">
+          </div>
+          <div class="body">
+            <h3>电梯停在十三层</h3>
+            <div class="meta">2026 · 8集 · 都市悬疑</div>
+            <p class="desc">一栋老写字楼里反复出现的十三层，牵出五年前的一桩旧案。</p>
+            <div class="actions">
+              <button class="act like" type="button" data-count="1534">👍 点赞 <b>1534</b></button>
+              <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="都市" data-name="合租第一夜">
+          <div class="thumb"><span class="badge">都市</span>
+            <img src="https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=700&q=70" alt="都市群像短剧《合租第一夜》的公寓客厅场景">
+          </div>
+          <div class="body">
+            <h3>合租第一夜</h3>
+            <div class="meta">2026 · 10集 · 都市群像</div>
+            <p class="desc">四个陌生人在同一屋檐下，把各自的城市难题摊开来讲。</p>
+            <div class="actions">
+              <button class="act like" type="button" data-count="786">👍 点赞 <b>786</b></button>
+              <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="古装" data-name="锦衣小厨娘">
+          <div class="thumb"><span class="badge">古装</span>
+            <img src="https://images.unsplash.com/photo-1466637574441-749b8f19452f?auto=format&fit=crop&w=700&q=70" alt="古装美食短剧《锦衣小厨娘》的灶台与餐具特写">
+          </div>
+          <div class="body">
+            <h3>锦衣小厨娘</h3>
+            <div class="meta">2025 · 18集 · 美食日常</div>
+            <p class="desc">一碗雪梨羹换来一张通行令牌，小厨娘的升职路线由此开始。</p>
+            <div class="actions">
+              <button class="act like" type="button" data-count="1102">👍 点赞 <b>1102</b></button>
+              <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="悬疑" data-name="凌晨四点的来电">
+          <div class="thumb"><span class="badge">悬疑</span>
+            <img src="https://images.unsplash.com/photo-1495364141860-b0d03eccd065?auto=format&fit=crop&w=700&q=70" alt="悬疑短剧《凌晨四点的来电》的深夜电话与台灯画面">
+          </div>
+          <div class="body">
+            <h3>凌晨四点的来电</h3>
+            <div class="meta">2025 · 9集 · 心理悬疑</div>
+            <p class="desc">每天同一时间响起的陌生号码，让一通电话变成了一场自我审讯。</p>
+            <div class="actions">
+              <button class="act like" type="button" data-count="1319">👍 点赞 <b>1319</b></button>
+              <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="studio">
+    <div class="wrap">
+      <div class="two">
+        <div>
+          <div class="sec-head">
+            <div class="kicker">关于黑糖</div>
+            <h2>一支只做竖屏短剧的创作团队</h2>
+          </div>
+          <p>黑糖短剧成立于2019年，最初只是三位年轻导演用一台手机拍下的十分钟短篇。七年之后，我们仍然坚持“短小但不将就”：单集不拖沓，剧本不超过四个场景，情绪必须在最后一帧留给观众。我们相信，黑糖短剧的价值不在于时长，而在于它能不能让观众在地铁进站前，记住一个人的名字。</p>
+          <ul class="pill-list">
+            <li>自建编剧小组，每月集中打磨三到五个短篇脚本</li>
+            <li>竖屏分镜优先，用近景与特写承担叙事</li>
+            <li>每季上线后开放观众讨论，下一季采纳高频建议</li>
+            <li>新演员扶持计划常年开放，签约后完成一轮系统训练</li>
+          </ul>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=70" alt="黑糖短剧编剧与导演在会议桌前讨论短剧分镜">
+          <figcaption>黑糖短剧剧本围读现场</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">最新动态</div>
+        <h2>黑糖短剧季度更新与幕后速递</h2>
+        <p>从筹备到上线，黑糖短剧的进度都在这里公开。以下为2026年第四季度至冬季的安排。</p>
+      </div>
+      <ul class="timeline">
+        <li>
+          <time datetime="2026-12-18">2026年12月18日</time>
+          <h3>冬季档《糖霜里的夏天》全线上新</h3>
+          <p>12集一次更新完毕，都市甜宠线继续保持黑糖短剧标志性的轻节奏与实景拍摄。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-27">2026年11月27日</time>
+          <h3>好演员计划第二期公布</h3>
+          <p>46位签约演员完成台词与镜头训练，其中12位将首次担纲黑糖短剧集的主角。</p>
+        </li>
+        <li>
+          <time datetime="2026-10-09">2026年10月9日</time>
+          <h3>悬疑短篇单元《电梯停在十三层》开机</h3>
+          <p>全剧使用一栋真实老写字楼取景，夜景镜头由黑糖短剧摄影组连续三天通宵完成。</p>
+        </li>
+        <li>
+          <time datetime="2026-09-15">2026年9月15日</time>
+          <h3>观众共创机制上线</h3>
+          <p>追剧页新增剧情投票与人物走向建议，高频意见将在下一季剧本会中被正式讨论。</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">常见问题</div>
+        <h2>关于黑糖短剧，你可能想知道</h2>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>黑糖短剧的剧集可以在哪里观看？</summary>
+          <p>黑糖短剧官网提供剧集介绍、更新日历与剧集库筛选，具体播放入口以官网页面公告为准。我们不会在页面中要求观众提供任何账号密码。</p>
+        </details>
+        <details>
+          <summary>每部黑糖短剧大概多长？</summary>
+          <p>单集时长控制在3至10分钟，一部作品通常8至18集。我们更在意每一分钟是否推进剧情，而不是总时长。</p>
+        </details>
+        <details>
+          <summary>普通人有机会参与黑糖短剧拍摄吗？</summary>
+          <p>有。好演员计划常年开放报名，签约后会进入系统训练，再进入大小角色的试镜池，近年不少非科班演员由此出道。</p>
+        </details>
+        <details>
+          <summary>黑糖短剧的题材会一直局限在三种吗？</summary>
+          <p>都市、古装、悬疑是当前主线。我们也在筹划青春校园与职场生活两个新单元，剧本已在内部打磨。</p>
+        </details>
+        <details>
+          <summary>如何向黑糖短剧提出剧本或合作建议？</summary>
+          <p>可通过下方联系方式的投稿邮箱提交，标注剧名、梗概与人物小传即可，我们会在两周内回复初审意见。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">联系合作</div>
+        <h2>黑糖短剧商务与投稿通道</h2>
+        <p>品牌联名、场景赞助、演员经纪与剧本投稿，均欢迎来信。我们会在工作日逐一回复。</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <div class="thumb"><span class="badge">商务</span>
+            <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=700&q=70" alt="黑糖短剧商务办公室所在的写字楼外景">
+          </div>
+          <div class="body">
+            <h3>品牌合作</h3>
+            <p class="desc">brand@heitangduanju.example<br>工作日上午10点至下午6点回复。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><span class="badge">投稿</span>
+            <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=700&q=70" alt="黑糖短剧剧本投稿桌上的手写稿与钢笔">
+          </div>
+          <div class="body">
+            <h3>剧本投稿</h3>
+            <p class="desc">script@heitangduanju.example<br>请附千字梗概与人物小传。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><span class="badge">演员</span>
+            <img src="https://images.unsplash.com/photo-1489591004268-1e7f31d0e02e?auto=format&fit=crop&w=700&q=70" alt="黑糖短剧好演员计划的试镜等候区">
+          </div>
+          <div class="body">
+            <h3>演员招募</h3>
+            <p class="desc">cast@heitangduanju.example<br>附一段30秒自述视频。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <h3>黑糖短剧</h3>
+        <p>专注竖屏微短剧的原创厂牌，用三分钟讲一场完整的好戏。黑糖短剧官网持续更新剧集库、拍摄手记与合作通道。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#drama">热播短剧</a></li>
+          <li><a href="#studio">关于黑糖</a></li>
+          <li><a href="#news">最新动态</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关键词直达</h3>
+        <ul>
+          <li><a href="#drama">黑糖短剧免费看剧</a></li>
+          <li><a href="#drama">黑糖短剧都市爽剧</a></li>
+          <li><a href="#drama">黑糖短剧古装甜宠</a></li>
+          <li><a href="#drama">黑糖短剧悬疑短篇</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2019-2026 黑糖短剧 · 保留所有权利</span>
+      <span>内容为品牌展示用途，更新时间：2026年12月24日</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="top" type="button" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  var burger = document.getElementById('burger');
+  var menu = document.getElementById('menu');
+  burger.addEventListener('click', function(){
+    var open = menu.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  menu.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      menu.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* toast */
+  var toast = document.getElementById('toast'), tTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(tTimer);
+    tTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1800);
+  }
+
+  /* filter + search */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#grid .card'));
+  var empty = document.getElementById('empty');
+  var q = document.getElementById('q');
+  var currentCat = 'all';
+
+  function apply(){
+    var kw = (q.value || '').trim();
+    var shown = 0;
+    cards.forEach(function(c){
+      var cat = c.dataset.cat;
+      var name = c.dataset.name;
+      var okCat = (currentCat === 'all' || cat === currentCat);
+      var okKw = (!kw || name.indexOf(kw) > -1 || c.textContent.indexOf(kw) > -1);
+      var show = okCat && okKw;
+      c.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    empty.style.display = shown ? 'none' : 'block';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentCat = chip.dataset.filter;
+      apply();
+    });
+  });
+  document.getElementById('searchForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    apply();
+    if(cards.filter(function(c){return c.style.display !== 'none';}).length === 0){
+      showToast('没有找到相关剧集，换个关键词试试');
+    }
+  });
+  q.addEventListener('input', apply);
+
+  /* like + fav */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var b = btn.querySelector('b');
+      var n = parseInt(btn.dataset.count, 10);
+      if(btn.dataset.on === 'true'){
+        btn.dataset.on = 'false';
+        btn.dataset.count = n - 1;
+        b.textContent = n - 1;
+        btn.innerHTML = '👍 点赞 <b>' + (n-1) + '</b>';
+      }else{
+        btn.dataset.on = 'true';
+        btn.dataset.count = n + 1;
+        btn.innerHTML = '💜 已赞 <b>' + (n+1) + '</b>';
+      }
+    });
+  });
+  document.querySelectorAll('.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      if(on){
+        btn.setAttribute('aria-pressed','false');
+        btn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        btn.textContent = '★ 已收藏';
+        showToast('已加入我的收藏');
+      }
+    });
+  });
+
+  /* back to top */
+  var topBtn = document.getElementById('top');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ topBtn.classList.add('show'); }
+    else { topBtn.classList.remove('show'); }
+  }, {passive:true});
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"黑糖短剧",
+  "alternateName":"黑糖短剧官网",
+  "url":"https://heitangduanju.example/",
+  "description":"黑糖短剧是专注竖屏微短剧的原创厂牌，主打都市爽剧、古装甜宠与悬疑短篇。",
+  "foundingDate":"2019",
+  "sameAs":["https://heitangduanju.example/"],
+  "makesOffer":{
+    "@type":"Offer",
+    "itemOffered":{
+      "@type":"CreativeWorkSeries",
+      "name":"黑糖短剧剧集库",
+      "genre":["都市","古装","悬疑"]
+    }
+  }
+}
+</script>
+</body>
+</html>
